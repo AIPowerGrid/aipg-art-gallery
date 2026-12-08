@@ -3,8 +3,12 @@
 ## Scope
 
 Security-only candidate, separate from Studio's requested newest-first grid.
-This document does not record a production activation. It changes no Go code,
+This document does not record a production activation. It changes no Go runtime code,
 schema, Grid admission, billing policy, model defaults or session protocol.
+The Linux isolation test's fixed probes use a sandboxed shell for multicall
+coreutils compatibility on the newer Ubuntu runner. Its input/host-secret/
+capability/environment/network assertions are unchanged; no production Go
+function or sandbox restriction is altered.
 
 The December7 refreshed production audit found high/critical dependencies in
 the October lockfile. The candidate pairs Next/ESLint16.5.1, ws8.23.1,

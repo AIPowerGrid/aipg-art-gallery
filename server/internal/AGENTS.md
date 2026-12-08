@@ -24,6 +24,10 @@ package owns one concern; `app/app.go` wires them together.
   with the distribution library cache/alternative links read-only, not all of
   `/etc`; BLAS/OpenMP initialization is single-threaded. Linux tests also prove
   zero effective capabilities and absence of host credentials.
+  Test-only filesystem/environment probes launch fixed commands through the
+  sandboxed shell so multicall coreutils retain the right command name when
+  the sandbox entrypoint is mounted as `/codec/tool`. All original isolation
+  assertions remain mandatory; production codec invocation is unchanged.
   The resolved executable alone is bound at `/codec/tool`, not its parent;
   a versioned static codec requires separate provenance/hash/service proof.
   Deployment must verify actual PATH resolution, not accept a system fallback.
