@@ -30,6 +30,11 @@ layout. Presentation and interaction only; data and auth logic come from `lib/`.
 - Gallery/media: `creation-card.tsx`, `media-card.tsx`, `image-modal.tsx`, `gallery-filter.tsx`,
   `creations-grid.tsx`, `active-jobs-indicator.tsx`. Create flow: `create/*`. Misc: `header.tsx`,
   `network-selector.tsx`, `dimension-slider.tsx`, `error-boundary.tsx`.
+  Studio uses the same grid cards for active/newest and earlier image jobs,
+  with the newest first in the leftmost masonry column. There is no separate
+  latest-image canvas. Single images retain intrinsic proportions at column
+  width; clicking opens the existing modal. Library and video layouts remain
+  unchanged.
 - Director onboarding: `create/director/*` exposes one contextual coach mark at a time in the required
   first-render order: add a segment, select it, enter a prompt, generate a private Krea 2 Turbo start
   frame or upload one, then render.

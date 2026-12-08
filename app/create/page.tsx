@@ -6,7 +6,6 @@ import { Film, ImageIcon } from "lucide-react";
 import { Header } from "@/components/header";
 import { AuthModal } from "@/components/auth-modal";
 import { PromptForm, StudioRail, CreationsGrid } from "@/components/create";
-import { CreationCard } from "@/components/creation-card";
 import type { LoraSpec, StudioTab } from "@/components/create";
 import {
   useStylesConfig,
@@ -422,37 +421,12 @@ function CreatePageContent({ onVideo }: { onVideo: () => void }) {
               fundingUrl={fundingURL}
             />
 
-            {creations[0] && (
-              <section aria-label="Current generation">
-                <div className="mb-3 flex items-center justify-between gap-4">
-                  <h2 className="text-sm font-semibold text-white">
-                    {creations[0].isGenerating
-                      ? "Generating"
-                      : "Latest creation"}
-                  </h2>
-                  <a
-                    href="/profile"
-                    className="text-sm text-indigo-300 hover:text-indigo-200"
-                  >
-                    My creations
-                  </a>
-                </div>
-                <CreationCard
-                  creation={creations[0]}
-                  onDelete={removeCreation}
-                  onRegenerate={() => handleEditInStudio(creations[0])}
-                  onExtractComplete={refresh}
-                  displayMode="focus"
-                />
-              </section>
-            )}
-
             <CreationsGrid
-              creations={creations.slice(1, 9)}
+              creations={creations.slice(0, 9)}
               onDelete={removeCreation}
               onEditInStudio={handleEditInStudio}
               onRefresh={refresh}
-              isGenerating={false}
+              isGenerating={isGenerating || hasActiveJobs}
               heading="Recent creations"
               viewAllHref="/profile"
               hideEmptyState

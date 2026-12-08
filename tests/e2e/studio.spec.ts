@@ -1,9 +1,103 @@
 import { expect, Page, test } from "@playwright/test";
 import { readFileSync } from "node:fs";
+import sharp from "sharp";
 
-const IMAGE =
-  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=";
-const BATCH_IMAGE = `data:image/png;base64,${readFileSync("public/aipg_logo_small.png").toString("base64")}`;
+const IMAGE = `data:image/png;base64,${readFileSync("public/aipg_logo_small.png").toString("base64")}`;
+const BATCH_IMAGE = IMAGE;
+
+for (const width of [1280, 390]) {
+  test(`keeps an active image in the first grid card through completion at ${width}px`, async ({ page }, testInfo) => {
+    await page.setViewportSize({ width, height: 900 });
+    await installStudioMocks(page);
+    let complete = false;
+    const errors: string[] = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await page.addInitScript(() => {
+      localStorage.setItem('aipg-job-store', JSON.stringify({ state: { requests: [], jobs: [{
+        jobId: 'active-grid-job', walletAddress: 'account-1', type: 'image',
+        modelId: 'Krea 2 Turbo', modelName: 'Krea 2 Turbo',
+        prompt: 'Newest image stays in the grid', status: 'processing',
+        submittedAt: Date.now(), width: 1024, height: 1024,
+      }] }, version: 0 }));
+    });
+    await page.route('**/api-preview/jobs/active-grid-job', route => route.fulfill({ json: {
+      jobId: 'active-grid-job', gridJobId: 'active-core-receipt',
+      status: complete ? 'completed' : 'processing', faulted: false,
+      finished: complete ? 1 : 0, processing: complete ? 0 : 1,
+      waiting: 0, waitTime: 1, queuePosition: 0,
+      generations: complete ? [{ id: 'active-output', kind: 'image', seed: '42', url: IMAGE }] : [],
+    } }));
+    await page.route('**/api-preview/gallery', route => route.request().method() === 'POST'
+      ? route.fulfill({ json: { success: true } }) : route.fallback());
+    await page.goto('/create');
+    const results = page.getByRole('region', { name: 'Recent creations' });
+    const firstCard = results.locator('.masonry-grid > div').first().locator(':scope > div').first();
+    await expect(firstCard.getByText('Creating image...', { exact: true })).toBeVisible();
+    await expect(firstCard.getByText('Newest image stays in the grid', { exact: true })).toBeVisible();
+    const loadingBox = await firstCard.boundingBox();
+    expect(loadingBox!.width).toBeLessThanOrEqual(320);
+    complete = true;
+    await expect(firstCard.getByRole('img', { name: 'Newest image stays in the grid' })).toBeVisible({ timeout: 20_000 });
+    const completedBox = await firstCard.boundingBox();
+    expect(completedBox!.width).toBeCloseTo(loadingBox!.width, 0);
+    await expect(page.getByRole('region', { name: 'Current generation' })).toHaveCount(0);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    expect(errors).toEqual([]);
+    await page.screenshot({ path: testInfo.outputPath('newest-grid-result.png'), fullPage: true });
+  });
+
+  for (const [shape, imageWidth, imageHeight] of [
+    ['portrait', 512, 1024], ['landscape', 1344, 768],
+    ['square', 1024, 1024], ['small', 128, 96],
+  ] as const) {
+    test(`keeps the newest ${shape} image in the results grid at ${width}px`, async ({ page }, testInfo) => {
+      await page.setViewportSize({ width, height: 900 });
+      await installStudioMocks(page);
+      const errors: string[] = [];
+      page.on('pageerror', error => errors.push(error.message));
+      const url = 'https://images.aipg.art/preview-fixture.png';
+      const raster = await sharp({ create: { width: imageWidth, height: imageHeight,
+        channels: 3, background: '#428a72' } }).png().toBuffer();
+      await page.route('https://images.aipg.art/**/preview-fixture.png', route => route.fulfill({ contentType: 'image/png', body: raster }));
+      await page.route(url, route => route.fulfill({ contentType: 'image/png', body: raster }));
+      // Deliberately wrong request dimensions must not dictate completed geometry.
+      await page.route('**/api-preview/gallery/me*', route => route.fulfill({ json: {
+        items: [{ ...ITEMS[0], mediaUrls: [url], params: { width: 1024, height: 1024 } }, ITEMS[1]], count: 2,
+      } }));
+      await page.route('**/api-preview/gallery/latest-job/media', route => route.fulfill({ json: {
+        jobId: 'latest-job', mediaUrls: [url], type: 'image', source: 'cache',
+      } }));
+      await page.goto('/create');
+      const region = page.getByRole('region', { name: 'Recent creations' });
+      const preview = region.getByRole('img', { name: ITEMS[0].prompt });
+      await expect(preview).toBeVisible();
+      await expect.poll(() => preview.evaluate(image =>
+        (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 1,
+      )).toBe(true);
+      await expect(preview).toHaveAttribute('src', /\/cdn-cgi\/image\/width=400,quality=80,format=auto\/preview-fixture.png$/);
+      await expect(preview).not.toHaveClass(/sr-only/);
+      const box = await preview.boundingBox();
+      expect(box).not.toBeNull();
+      expect(box!.width / box!.height).toBeCloseTo(imageWidth / imageHeight, 2);
+      expect(box!.width).toBeLessThanOrEqual(320);
+      const regionBox = await region.boundingBox();
+      expect(box!.width).toBeLessThanOrEqual(regionBox!.width / 2);
+      expect(Math.abs(box!.x - regionBox!.x)).toBeLessThanOrEqual(2);
+      const older = await region.getByRole('img', { name: ITEMS[1].prompt }).boundingBox();
+      expect(box!.x).toBeLessThan(older!.x);
+      await expect(page.getByRole('region', { name: 'Current generation' })).toHaveCount(0);
+      await expect(page.getByRole('heading', { name: 'Latest creation' })).toHaveCount(0);
+      const frame = await preview.evaluate(image => image.parentElement!.getBoundingClientRect().width);
+      expect(frame).toBeCloseTo(box!.width, 0);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+      await preview.scrollIntoViewIfNeeded();
+      await page.screenshot({ path: testInfo.outputPath(`grid-${shape}.png`) });
+      await preview.click();
+      await expect(page.getByRole('button', { name: 'Download', exact: true })).toBeVisible();
+      expect(errors).toEqual([]);
+    });
+  }
+}
 
 for (const width of [1280, 390]) {
   test(`uses the MOSS source-image preset without unsupported controls at ${width}px`, async ({ page }, testInfo) => {
@@ -64,9 +158,10 @@ for (const width of [1280, 390]) {
     await expect(page.getByRole('button', { name: /LoRA/ })).toHaveCount(0);
     await page.getByPlaceholder('Describe your image...').fill('Synthetic MOSS source-image fixture');
     await page.getByRole('button', { name: width < 768 ? 'Generate' : /Generate.*with MOSS/, exact: width < 768 }).click();
-    const canvas = page.getByRole('region', { name: 'Current generation' });
-    await expect(canvas.locator('img')).toHaveCount(1, { timeout: 20_000 });
-    await expect.poll(() => canvas.locator('img').evaluateAll(images => images.every(
+    const canvas = page.getByRole('region', { name: 'Recent creations' });
+    const output = canvas.getByRole('img', { name: 'Synthetic MOSS source-image fixture' });
+    await expect(output).toHaveCount(1, { timeout: 20_000 });
+    await expect.poll(() => output.evaluateAll(images => images.every(
       image => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 1,
     ))).toBe(true);
     expect(posts).toBe(1);
@@ -283,7 +378,7 @@ test("shows a definite credit rejection without retrying or losing the prompt", 
   expect(state.requests).toEqual([]);
   expect(state.jobs).toEqual([]);
   await page.reload();
-  await expect(page.getByRole("heading", { name: "Latest creation" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Recent creations" })).toBeVisible();
   expect(posts).toBe(1);
   expect(errors).toEqual([]);
 });
@@ -360,19 +455,22 @@ for (const scenario of ["other owner", "newer success"] as const) {
       localStorage.setItem("aipg-job-store", JSON.stringify({ state: { jobs, requests: [] }, version: 0 }));
     }, scenario);
     await page.goto("/create");
-    await expect(page.getByRole("heading", { name: "Latest creation" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Recent creations" })).toBeVisible();
     await expect(page.getByText("An unrelated failure", { exact: true })).toHaveCount(0);
   });
 }
 
-test("focuses the latest result and gives Google accounts a creation library", async ({ page }) => {
+test("keeps the latest result in the grid and gives Google accounts a creation library", async ({ page }) => {
   await installStudioMocks(page);
   await page.goto("/create");
 
   await expect(page.getByText("Preview price $0.001")).toBeVisible();
   await expect(page.getByText("Free during preview")).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Latest creation" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Latest creation" })).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Recent creations" })).toBeVisible();
+  const results = page.getByRole('region', { name: 'Recent creations' });
+  await expect(results.locator('.masonry-grid > div').first().getByRole('img', { name: ITEMS[0].prompt })).toBeVisible();
+  await expect(results.locator('img')).toHaveCount(2);
   await expect(page.getByRole("link", { name: "My Creations", exact: true }).first()).toBeVisible();
   await expect(page.locator("header").getByRole("link", { name: "Sign in" })).toHaveCount(0);
   await page.locator("header").getByRole("button", { name: "Account" }).click();
@@ -380,7 +478,8 @@ test("focuses the latest result and gives Google accounts a creation library", a
   await page.keyboard.press("Escape");
 
   await page.reload();
-  await expect(page.getByRole("heading", { name: "Latest creation" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Recent creations" })).toBeVisible();
+  await expect(results.locator('.masonry-grid > div').first().getByRole('img', { name: ITEMS[0].prompt })).toBeVisible();
 
   await page.getByRole("link", { name: "My Creations", exact: true }).first().click();
   await expect(page).toHaveURL(/\/profile$/);
@@ -390,11 +489,11 @@ test("focuses the latest result and gives Google accounts a creation library", a
   ).toBeVisible();
 });
 
-test("keeps the focused Studio inside a mobile viewport", async ({ page }) => {
+test("keeps the Studio results grid inside a mobile viewport", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await installStudioMocks(page);
   await page.goto("/create");
-  await expect(page.getByRole("heading", { name: "Latest creation" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Recent creations" })).toBeVisible();
 
   const bounds = await page.evaluate(() => ({
     viewportWidth: window.innerWidth,
@@ -440,9 +539,10 @@ for (const width of [1280, 390]) {
     await expect(page.getByRole('checkbox', { name: 'Generate 4 images' })).toBeChecked();
     await page.getByPlaceholder('Describe your image...').fill('Four batch canary images');
     await page.getByRole('button', { name: /Generate.*4/ }).click();
-    const canvas = page.getByRole('region', { name: 'Current generation' });
-    await expect(canvas.locator('img')).toHaveCount(4, { timeout: 20000 });
-    await expect.poll(() => canvas.locator('img').evaluateAll(images => images.every(
+    const canvas = page.getByRole('region', { name: 'Recent creations' });
+    const outputs = canvas.getByRole('img', { name: /^Four batch canary/ });
+    await expect(outputs).toHaveCount(4, { timeout: 20000 });
+    await expect.poll(() => outputs.evaluateAll(images => images.every(
       image => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 1,
     ))).toBe(true);
     expect(posts).toBe(1);
