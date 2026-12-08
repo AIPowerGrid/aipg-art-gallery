@@ -61,9 +61,10 @@ route handlers for things that must not run in the browser — including wallet 
 - `/create` treats an explicit live-model `offline` status as unavailable:
   identify the model as offline and disable both button and Enter-key submission.
 - `/create` keeps Advanced settings scoped to the selected model, offers native
-  batch only for certified text-to-image flows, and gives the newest active or
-  completed image a compact, left-aligned preview with click-to-enlarge, not
-  an oversized primary canvas. `supportsImageBatch` admits only
+  batch only for certified text-to-image flows. Active/newest image jobs occupy
+  the first (leftmost) card of the same Recent creations masonry grid, never a
+  separate featured preview. Cards retain intrinsic image proportions and
+  click-to-enlarge. `supportsImageBatch` admits only
   explicitly qualified, online Z-image/Klein/Krea text-to-image selections;
   missing status, source images and other models hide/reset batch. Core remains
   the admission and billing authority. Older work links to `/profile`.

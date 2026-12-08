@@ -59,7 +59,7 @@ Production-build Playwright coverage for consumer-facing generation routes.
   real handler/transport tests cover ceiling drift and missing Core support.
   Node-environment download tests cover protocol/host/MIME/redirect/size controls;
   shared Jest setup touches `window` only in browser environments.
-- `e2e/studio.spec.ts` - authenticated Studio focus/preview pricing, universal
+- `e2e/studio.spec.ts` - authenticated Studio results-grid pricing, universal
   account-menu and creation-library navigation, mobile overflow, and a lost POST
   response followed by browser reload/read-only recovery with one generation POST.
   A second case changes the canonical account at reload and recovers using
@@ -76,10 +76,11 @@ Production-build Playwright coverage for consumer-facing generation routes.
   out-of-band dimensions and unqualified LoRA/batch controls, and bind source
   pixels plus50steps/CFG3/Euler/simple to one mocked submission. Screenshots
   and full image decoding prove client rendering only, not paid GPU execution.
-  Focus-preview raster fixtures check portrait, landscape, square and small
+  Results-grid raster fixtures check portrait, landscape, square and small
   outputs at desktop/mobile widths, including mismatched request dimensions.
-  Assert intrinsic proportions, no upscaling, compact left-aligned size, original-image
-  loading and modal access without a live generation or credit spend.
+  Assert intrinsic proportions, column-bounded size, newest-first/leftmost
+  placement without a separate featured preview, thumbnail decoding and modal
+  access without a live generation or credit spend.
 
 ## Local Contracts
 

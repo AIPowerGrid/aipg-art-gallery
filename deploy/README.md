@@ -1,5 +1,21 @@
 # aipg.art production release
 
+## Studio Results Grid Candidate (2026-12-07)
+
+The current layout candidate removes the separate latest-image preview from
+Studio. Active/newest images remain the first card in the existing Recent
+creations masonry grid; saved history, full-size modal access and video are
+unchanged. This is not a production activation record.
+
+The refreshed production dependency audit blocks deployment of the current
+lockfile: it reports high/critical findings in Next.js, follow-redirects, ws
+and the wallet SDKs' Zod dependency chain. Do not use the older successful PR
+audit as current clearance, suppress advisories or force a Zod major override.
+The latest Reown AppKit Wallet still declares Zod3. Its runtime/declaration
+compatibility needs an independently reviewed TypeScript-compatible migration;
+the main website's JavaScript-only SDK patches are not drop-in qualification
+for Gallery. Preserve the selected production release while this gate is red.
+
 ## MOSS Image Rollout (2026-10-20)
 
 Production selects `c972bfa4ada7b020c465b88e05d0ebe986baef74` (PR57), with

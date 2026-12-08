@@ -48,7 +48,7 @@ export function CreationsGrid({
   }
 
   return (
-    <div>
+    <section aria-label={heading}>
       <div className="mb-4 flex items-center justify-between gap-4">
         <h2 className="text-lg font-semibold text-white">{heading}</h2>
         {viewAllHref && (
@@ -72,6 +72,6 @@ export function CreationsGrid({
           />
         ))}
       </Masonry>
-    </div>
+    </section>
   );
 }
