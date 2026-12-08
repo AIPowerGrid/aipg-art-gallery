@@ -6,6 +6,12 @@ Production-build Playwright coverage for consumer-facing generation routes.
 
 ## Ownership
 
+- `e2e/wallet-dependencies.spec.ts` - actual RainbowKit/wagmi chooser with a
+  synthetic EIP6963 wallet at390/1280pixels. Connect, explicit signature
+  rejection, disconnect and reload preserve the Google session without linking
+  or sending transactions. It is not real provider pairing, a successful SIWE
+  proof or hardware-wallet qualification. Runtime/type port regressions live
+  under `scripts/` and also execute against the pruned production dependency tree.
 - `e2e/director.spec.ts` - legacy project preservation in Edit / Assemble,
   no paid timeline submission, assembly-first navigation/shared site header and
   mobile assembly overflow. Old render-hook contracts remain separately unit tested;

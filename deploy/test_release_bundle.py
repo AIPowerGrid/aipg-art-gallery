@@ -55,7 +55,7 @@ class ArchiveTests(unittest.TestCase):
             "commit": COMMIT,
             "tree": "2" * 40,
             "platform": "linux-x64",
-            "runtime": {"node": "22.23.2", "go": "go1.26.9"},
+            "runtime": {"node": "22.23.2", "go": "go1.26.11"},
             "public_env": PROFILE,
             "source": {
                 "package.json": hashlib.sha256(self.data["package.json"]).hexdigest()
@@ -127,7 +127,8 @@ class ArchiveTests(unittest.TestCase):
         for field, value in (
             ("commit", "3" * 40),
             ("platform", "linux-arm64"),
-            ("runtime", {"node": "20.0.0", "go": "go1.26.9"}),
+            ("runtime", {"node": "20.0.0", "go": "go1.26.11"}),
+            ("runtime", {"node": "22.23.2", "go": "go1.26.9"}),
         ):
             with self.subTest(field=field):
                 self.write(lambda m, field=field, value=value: m.update({field: value}))

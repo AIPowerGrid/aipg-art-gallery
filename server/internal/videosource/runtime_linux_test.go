@@ -42,21 +42,26 @@ func TestLinuxCodecSandboxActuallyIsolatesHost(t *testing.T) {
 		t.Fatal(err)
 	}
 	ctx := context.Background()
-	if _, err := run(ctx, "test", work, "-e", inside); err != nil {
+	// The sandbox mounts its entrypoint as /codec/tool. Launch test probes via
+	// the shell so multicall coreutils still receive their real command names.
+	probe := func(args ...string) ([]byte, error) {
+		return run(ctx, "sh", work, append([]string{"-c", `command "$@"`, "sandbox-probe"}, args...)...)
+	}
+	if _, err := probe("test", "-e", inside); err != nil {
 		t.Fatal("sandbox cannot see its input")
 	}
-	if _, err := run(ctx, "test", work, "-e", secret); err == nil {
+	if _, err := probe("test", "-e", secret); err == nil {
 		t.Fatal("sandbox can read a host file outside its workspace")
 	}
-	if _, err := run(ctx, "test", work, "-e", "/etc/shadow"); err == nil {
+	if _, err := probe("test", "-e", "/etc/shadow"); err == nil {
 		t.Fatal("sandbox exposes host credentials")
 	}
-	status, err := run(ctx, "cat", work, "/proc/self/status")
+	status, err := probe("cat", "/proc/self/status")
 	if err != nil || !strings.Contains(string(status), "CapEff:\t0000000000000000\n") {
 		t.Fatal("codec retains effective capabilities")
 	}
 	t.Setenv("GALLERY_SANDBOX_FIXTURE_SECRET", "must-not-reach-codec")
-	environment, err := run(ctx, "env", work)
+	environment, err := probe("env")
 	if err != nil || strings.Contains(string(environment), "GALLERY_SANDBOX_FIXTURE_SECRET") {
 		t.Fatal("codec environment not isolated")
 	}
@@ -64,7 +69,7 @@ func TestLinuxCodecSandboxActuallyIsolatesHost(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	codecNetwork, err := run(ctx, "readlink", work, "/proc/self/ns/net")
+	codecNetwork, err := probe("readlink", "/proc/self/ns/net")
 	if err != nil || strings.TrimSpace(string(codecNetwork)) == hostNetwork {
 		t.Fatal("codec shares the host network namespace")
 	}

@@ -71,6 +71,7 @@ yarn-error.log*
 *.tmp
 *.temp
 *.patch
+!/patches/*.patch
 
 # ===================
 # Archives

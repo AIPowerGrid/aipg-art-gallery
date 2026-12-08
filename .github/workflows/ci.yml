@@ -26,12 +26,14 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm test -- --runInBand
+      - run: node --test scripts/wallet-schema.test.mjs
       - run: node --test scripts/check-build-privacy.test.mjs
       - run: npm run build
       - run: node scripts/check-build-privacy.mjs
       - run: npm audit --omit=dev --audit-level=high
       - run: npm ci --omit=dev
       - run: npm ls --omit=dev
+      - run: node --test scripts/wallet-schema.test.mjs
 
   backend:
     name: Backend
@@ -181,6 +183,7 @@ jobs:
       - run: npm audit --omit=dev --audit-level=high
       - run: npm ci --omit=dev
       - run: npm ls --omit=dev
+      - run: node --test scripts/wallet-schema.test.mjs
       - name: Verify the actual pruned frontend starts
         shell: bash
         run: |
