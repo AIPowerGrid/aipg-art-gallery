@@ -28,7 +28,14 @@ Next.js web process and Go API process from one commit-pinned release.
 
 ## Local Contracts
 
-- December's security candidate uses the paired Next/ESLint16.5.1, ws8.23.1,
+- December's production rollout selects `gallery-bc898d6f` (PR63); keep
+  independently activated `gallery-acb4a3e6` (PR62) as its security-patched
+  old-layout rollback. Exact-main provenance, host pruned-runtime audits,
+  seven unprivileged restored-backup race suites, drained activation and
+  read-only public browser checks pass. Environment, schema and ingress are
+  preserved; no new paid generation or real wallet signing is claimed.
+  See the current acceptance record at the top of `README.md`.
+- December's security graph uses the paired Next/ESLint16.5.1, ws8.23.1,
   follow-redirects1.16.3 and native Zod4.6.7 graph, an official Coinbase port
   and version-bound Reown runtime/declaration patch. Run wallet schema checks
   after production pruning too. `SECURITY_2026_12.md` records qualification,

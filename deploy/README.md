@@ -1,14 +1,71 @@
 # aipg.art production release
 
-## December Security Candidate
+## Studio Results Grid (2026-12-07)
+
+Production selects `bc898d6f59b9a723211e92f7de76eadaaf24eac5` (PR63),
+activated `2026-12-08T03:14:44Z` (December 7, America/New_York).
+The independently activated security baseline
+`acb4a3e62f5954d188c06a169ecce0875f527604` (PR62) is the compatible
+old-layout rollback. Both services run from the selected release; no older
+dependency graph is the normal rollback for this UI change.
+
+Studio puts the newest/active image back in the first leftmost card of the
+existing Recent creations masonry grid. There is no separate oversized latest-
+image section. Existing thumbnail proportions, click-to-enlarge, account
+history, video, models, authentication and billing contracts are preserved.
+
+Exact-main [security CI](https://github.com/AIPowerGrid/aipg-art-gallery/actions/runs/47973165708)
+and [grid CI](https://github.com/AIPowerGrid/aipg-art-gallery/actions/runs/47974862741)
+pass, including CodeQL/full-history Gitleaks, source and compiled/container Go
+scans, pruned runtime and authenticated-encryption controls. The final main
+revision passes 323 Jest and 52 production-build browser tests. The actual
+production npm graph reports zero known vulnerabilities; Go scans report zero
+affected vulnerabilities, with three module-only findings not reached by the
+application. Those module findings are not claimed fixed.
+
+All four artifacts for each exact main revision pass independent hosted-runner
+attestation verification. Ciphertext, recipient certificate, archive, SBOM,
+source and extracted-file commitments match. Each stage passes the actual
+Node 22.23.2 pruned runtime, native wallet-validator baseline and Go 1.26.11
+checks, then seven standalone race-test packages without skips against a fresh
+disposable restricted-role restore. Tests run unprivileged with verified real
+codec copies, no inherited application credentials, and unchanged restored
+rows, columns, constraints, indexes, policies and RLS fingerprints.
+
+The portable verification helper initially omitted an admin-tool PATH and
+shared style fixtures; correcting its isolated environment/copy makes the
+unchanged suites pass. A pre-switch ingress readiness check also stopped on
+Nginx's asynchronous reload; waiting for actual guard readiness resolves it.
+No failed qualification selected a release or relaxed a test. Both subsequent
+activations gate fresh generation mutations, preserve GET receipt recovery,
+drain processing/uncertain journal entries twice and restart only Gallery.
+Environment, migration checksums and original ingress remain unchanged;
+service state, process working directories and backend executable identity
+match. The temporary guard is removed and anonymous submission returns 401.
+
+Read-only browser QA against the genuine public deployment passes at 390,
+768 and 1280 pixels: leftmost normal-sized newest image, intrinsic landscape
+ratio, no featured section or horizontal overflow, functional full-size modal,
+and zero page errors. Screenshots are inspected. API/image fixtures are
+isolated in a fresh browser context; these checks are not real generation,
+successful wallet signing or a purchased-credit canary. No credits are spent.
+
+Private evidence is retained under `/var/lib/aipg-release-proof/gallery-<sha>`.
+One independently scoped superseded runtime (`gallery-c972bfa4`) is pruned for
+headroom only after its encrypted recovery archive matches its retained
+manifest. Active and rollback releases and all recovery evidence remain.
+This documentation-only follow-up does not require selecting a new app build.
+
+## December Security Qualification
 
 The refreshed release gates require the security-only candidate documented in
 `SECURITY_2026_12.md`: patched Node dependencies, native Zod4 wallet validation,
 Go1.26.11, OpenTelemetry1.47.0 and the reviewed Gorilla mask-key fix. It also
 retains all Linux isolation assertions with multicall-compatible test probes.
 This supersedes older dependency clearance/minimums below, not their historical
-generation receipts. It is not an activation record. Keep a security-patched
-old-layout release as rollback for the separate Studio results-grid rollout.
+generation receipts. The activation and security-patched old-layout rollback
+are recorded above; `SECURITY_2026_12.md` retains the qualification scope and
+reproduction details.
 
 ## MOSS Image Rollout (2026-10-20)
 
