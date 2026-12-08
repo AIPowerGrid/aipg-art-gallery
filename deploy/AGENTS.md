@@ -34,6 +34,9 @@ Next.js web process and Go API process from one commit-pinned release.
   after production pruning too. `SECURITY_2026_12.md` records qualification,
   limitations and reproduction, not activation. A normal rollback for the
   layout change must retain these security fixes.
+  The builder/bundle validators also require Go1.26.11, OpenTelemetry1.47.0
+  and the reviewed Gorilla mask-key fix. Preserve exact toolchain/source and
+  container-executable scan gates; no old Go artifact is a qualified rollback.
 - October20's MOSS rollout selects `gallery-c972bfa4` with Core0d2ee0b7.
   Exact-main provenance, host pruned-runtime and restored-backup race gates
   pass, followed by one purchased img2img/browser/reload canary at10000micro-USD.

@@ -3,12 +3,20 @@
 ## Scope
 
 Security-only candidate, separate from Studio's requested newest-first grid.
-This document does not record a production activation. It changes no Go runtime code,
-schema, Grid admission, billing policy, model defaults or session protocol.
+This document does not record a production activation. It changes no application
+handlers, schema, Grid admission, billing policy, model defaults or session protocol.
 The Linux isolation test's fixed probes use a sandboxed shell for multicall
 coreutils compatibility on the newer Ubuntu runner. Its input/host-secret/
 capability/environment/network assertions are unchanged; no production Go
 function or sandbox restriction is altered.
+
+The refreshed Go gate also requires Go1.26.11 for GO-2026-6859/GO-2026-6809,
+OpenTelemetry1.47.0 for GO-2026-6974, and the upstream Gorilla WebSocket mask
+fix `v1.5.4-0.20240701034025-d67f41855da4` for GO-2026-6278. The official Go
+builder is digest-pinned; bundle creation/verification bind the same exact
+toolchain. Source call-graph and compiled/container-binary scans remain
+independent gates. Symbol reachability is not proof that every vulnerability's
+runtime prerequisites were exposed on the deployed app.
 
 The December7 refreshed production audit found high/critical dependencies in
 the October lockfile. The candidate pairs Next/ESLint16.5.1, ws8.23.1,

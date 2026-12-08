@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The backend (chi router, Go 1.26.9 minimum pinned in go.mod). The only component that talks to the grid, the on-chain
+The backend (chi router, Go 1.26.11 minimum pinned in go.mod). The only component that talks to the grid, the on-chain
 vaults, Cloudflare R2, and Postgres. Brokers image, video, and 3D generation jobs,
 serves the gallery + media, validates auth sessions, runs Google One Tap sign-in, and proxies prompt enhancement.
 Entry point: `cmd/api/main.go`; all routes + HTTP handlers live in `internal/app/app.go`.
@@ -39,12 +39,17 @@ Entry point: `cmd/api/main.go`; all routes + HTTP handlers live in `internal/app
   `max_cost_micro_usd` for Core's atomic hold. Feature failure is a definite
   pre-dispatch422, not an uncertain paid submission. Omitted optional ceilings
   preserve existing request digests and the legacy image route.
-- Require Go 1.26.9 and x/net 0.60.0 or newer for the October 2026 HTTP/2
+- Require Go 1.26.11 and x/net 0.60.0 or newer for the current 2026 HTTP/2
   and standard-library security patches. Docker's builder is digest-pinned,
   and CI/CodeQL read the module's exact Go version. Both source and compiled-
   binary scans use govulncheck 1.9.0; advisory data remains live. Do not count
   non-reachable module findings as fixed or infer exploitability from symbols
   alone. Pass restored-data/race and deployment gates before replacing prod.
+- December's candidate also pins OpenTelemetry1.47.0 and the Gorilla
+  WebSocket cryptographic-mask fix `v1.5.4-0.20240701034025-d67f41855da4`.
+  This updates dependencies/toolchain, not handlers or billing. Run both
+  current source and compiled-binary vulnerability gates; October proof is
+  historical and cannot clear a new dependency graph.
 - Container builds retain Go function symbols (`-w`, not `-s -w`) for the
   compiled-binary scan. Stripping the symbol table forces govulncheck to
   module-level precision and can report unused packages as wildcard findings.

@@ -1,5 +1,15 @@
 # aipg.art production release
 
+## December Security Candidate
+
+The refreshed release gates require the security-only candidate documented in
+`SECURITY_2026_12.md`: patched Node dependencies, native Zod4 wallet validation,
+Go1.26.11, OpenTelemetry1.47.0 and the reviewed Gorilla mask-key fix. It also
+retains all Linux isolation assertions with multicall-compatible test probes.
+This supersedes older dependency clearance/minimums below, not their historical
+generation receipts. It is not an activation record. Keep a security-patched
+old-layout release as rollback for the separate Studio results-grid rollout.
+
 ## MOSS Image Rollout (2026-10-20)
 
 Production selects `c972bfa4ada7b020c465b88e05d0ebe986baef74` (PR57), with
@@ -118,7 +128,7 @@ operational evidence and rollback records remain in private operator state.
 ## CI-built release bundle
 
 The new `Verified release bundle` job follows the frontend/backend/browser/
-history gates. It compiles on Linux x64/Ubuntu22.04, honors Node22 and Go1.26.9,
+history gates. It compiles on Linux x64/Ubuntu22.04, honors Node22 and Go1.26.11,
 tests the pruned `next start`, scans the actual backend executable and generates
 CycloneDX inventories from installed frontend dependencies and the compiled
 backend. `release_bundle.py` binds committed source, the source tree, toolchain,
@@ -226,7 +236,7 @@ Production runs two services behind Nginx from one commit-pinned checkout:
 The release host must run the Node 22 LTS line used by `.nvmrc`, Docker, and
 CI. Do not build production with a different Node major; wallet packages may
 raise their minimum runtime without failing an older npm install.
-Backend builds require Go 1.26.9 as declared in `server/go.mod`; keep
+Backend builds require Go 1.26.11 as declared in `server/go.mod`; keep
 `GOTOOLCHAIN=auto` enabled so the pinned patch release is selected.
 
 ## October 2026 backend patch gate

@@ -64,13 +64,16 @@ jobs to the grid and serves gallery/media.
 - **Two processes:** `npm run dev` starts Next on 3000 and Go on 4000. Use `npm run dev:web`
   or `npm run dev:server` only when intentionally running one side.
 - **Runtime:** frontend builds and production use Node 22 as pinned by `.nvmrc`;
-  the backend requires Go 1.26.9 as pinned by `server/go.mod`. Docker,
+  the backend requires Go 1.26.11 as pinned by `server/go.mod`. Docker,
   CI, and the LXC release build must honor both pins.
-- Keep x/net at least 0.60.0 and Go at least 1.26.9 for the October 2026
+- Keep x/net at least 0.60.0 and Go at least 1.26.11 for the current 2026
   HTTP/2 and standard-library advisories. Source and compiled-binary scans
   remain mandatory; a symbol finding is not proof that every advisory's
   runtime prerequisites are exposed. Historical deployment proof is not a
   current vulnerability clearance or permission to use an older rollback.
+  Keep OpenTelemetry at1.47.0 and Gorilla WebSocket at the reviewed
+  `v1.5.4-0.20240701034025-d67f41855da4` fix or newer. December's standard-
+  library/telemetry/WebSocket findings supersede October's successful scans.
 - Keep Next.js and its ESLint config pinned together at 16.5.1 or a reviewed
   newer patch, with sharp at least 0.35.5, Axios at least 1.20.0 and source-map-js
   at least 1.2.2. The October image-optimizer/dependency advisories supersede

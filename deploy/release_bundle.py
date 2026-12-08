@@ -171,7 +171,7 @@ def check_manifest(manifest, commit):
     runtime = manifest.get("runtime", {})
     if (
         not re.fullmatch(r"22\.[0-9]+\.[0-9]+", runtime.get("node", ""))
-        or runtime.get("go") != "go1.26.9"
+        or runtime.get("go") != "go1.26.11"
     ):
         raise ValueError("Unreviewed release toolchain")
     entries = manifest.get("files")
@@ -351,7 +351,7 @@ def build_race_controls(repo, destination, commit):
         raise ValueError("Race controls require Linux x64 CI")
     if (
         run(["git", "rev-parse", "HEAD"], repo) != commit
-        or run(["go", "env", "GOVERSION"]) != "go1.26.9"
+        or run(["go", "env", "GOVERSION"]) != "go1.26.11"
         or destination.exists()
     ):
         raise ValueError("Invalid race-control source, toolchain or destination")
@@ -390,7 +390,7 @@ def build_race_controls(repo, destination, commit):
                 "schema": "aipg.gallery-race-controls.v1",
                 "commit": commit,
                 "platform": "linux-x64",
-                "go": "go1.26.9",
+                "go": "go1.26.11",
                 "controls": controls,
             },
             indent=2,
