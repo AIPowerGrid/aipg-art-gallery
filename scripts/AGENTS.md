@@ -17,6 +17,15 @@ import/migration and gallery maintenance. None is an app runtime endpoint.
   framework-key metadata, then check static and prerendered public outputs for
   those exact values. Reject missing metadata, unexpected shapes, symlinks and
   excessive sizes; never log key values. This is not a general secret scanner.
+- `wallet-schema.test.mjs` replays633 pinned original Reown validation cases
+  and verifies native Zod4, permission/event behavior, bounded collection
+  rejection and the official Coinbase typed-data parser. It also runs after
+  production pruning. `wallet-schema-types.ts` adds checked TypeScript output
+  contracts. `compare-reown-schemas.mjs` independently compares nested mutations
+  against an offline original SDK install; never use that vulnerable original
+  to build or serve Gallery. `build-reown-schema-declarations.mjs` regenerates
+  only the patched declarations from hash-pinned upstream TypeScript, preserving
+  the three explicit optional fields; it does not silently rewrite runtime JS.
 
 ## Local Contracts
 

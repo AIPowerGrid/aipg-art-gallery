@@ -1,0 +1,5787 @@
+{
+  "versions": {
+    "@reown/appkit-wallet": "1.8.19"
+  },
+  "sourceSha256": {
+    "frame": "11e8d0910a5079c954bc94241a6f2a87e6198d7f21d44f05dd235fc8733e8b1c"
+  },
+  "fixtures": [
+    {
+      "group": "frame",
+      "name": "AppConnectEmailRequest",
+      "missing": false,
+      "input": {
+        "email": "user@example.invalid"
+      },
+      "success": true,
+      "data": {
+        "email": "user@example.invalid"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectEmailRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectEmailRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectEmailRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectEmailRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectEmailRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectEmailRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectOtpRequest",
+      "missing": false,
+      "input": {
+        "otp": "example"
+      },
+      "success": true,
+      "data": {
+        "otp": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectOtpRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectOtpRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectOtpRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectOtpRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectOtpRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectOtpRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectSocialRequest",
+      "missing": false,
+      "input": {
+        "uri": "example"
+      },
+      "success": true,
+      "data": {
+        "uri": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectSocialRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectSocialRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectSocialRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectSocialRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectSocialRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppConnectSocialRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppGetSocialRedirectUriRequest",
+      "missing": false,
+      "input": {
+        "provider": "google"
+      },
+      "success": true,
+      "data": {
+        "provider": "google"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "AppGetSocialRedirectUriRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppGetSocialRedirectUriRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppGetSocialRedirectUriRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppGetSocialRedirectUriRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppGetSocialRedirectUriRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppGetSocialRedirectUriRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppGetUserRequest",
+      "missing": false,
+      "input": {},
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "AppGetUserRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppGetUserRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppGetUserRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppGetUserRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppGetUserRequest",
+      "missing": false,
+      "input": {},
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "AppGetUserRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "AppSetPreferredAccountRequest",
+      "missing": false,
+      "input": {
+        "type": "example"
+      },
+      "success": true,
+      "data": {
+        "type": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "AppSetPreferredAccountRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSetPreferredAccountRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSetPreferredAccountRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSetPreferredAccountRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSetPreferredAccountRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSetPreferredAccountRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": true,
+      "data": {
+        "type": "invalid"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "AppSwitchNetworkRequest",
+      "missing": false,
+      "input": {
+        "chainId": "example"
+      },
+      "success": true,
+      "data": {
+        "chainId": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "AppSwitchNetworkRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSwitchNetworkRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSwitchNetworkRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSwitchNetworkRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSwitchNetworkRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSwitchNetworkRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncDappDataRequest",
+      "missing": false,
+      "input": {
+        "projectId": "example"
+      },
+      "success": true,
+      "data": {
+        "projectId": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncDappDataRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncDappDataRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncDappDataRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncDappDataRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncDappDataRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncDappDataRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncThemeRequest",
+      "missing": false,
+      "input": {},
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncThemeRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncThemeRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncThemeRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncThemeRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncThemeRequest",
+      "missing": false,
+      "input": {},
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "AppSyncThemeRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailPrimaryOtpRequest",
+      "missing": false,
+      "input": {
+        "otp": "example"
+      },
+      "success": true,
+      "data": {
+        "otp": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailPrimaryOtpRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailPrimaryOtpRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailPrimaryOtpRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailPrimaryOtpRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailPrimaryOtpRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailPrimaryOtpRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailRequest",
+      "missing": false,
+      "input": {
+        "email": "user@example.invalid"
+      },
+      "success": true,
+      "data": {
+        "email": "user@example.invalid"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailSecondaryOtpRequest",
+      "missing": false,
+      "input": {
+        "otp": "example"
+      },
+      "success": true,
+      "data": {
+        "otp": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailSecondaryOtpRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailSecondaryOtpRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailSecondaryOtpRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailSecondaryOtpRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailSecondaryOtpRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "AppUpdateEmailSecondaryOtpRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "EventSchema",
+      "missing": false,
+      "input": {},
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "EventSchema",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "EventSchema",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "EventSchema",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "EventSchema",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "EventSchema",
+      "missing": false,
+      "input": {},
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "EventSchema",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectEmailResponse",
+      "missing": false,
+      "input": {
+        "action": "VERIFY_DEVICE"
+      },
+      "success": true,
+      "data": {
+        "action": "VERIFY_DEVICE"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectEmailResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectEmailResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectEmailResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectEmailResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectEmailResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectEmailResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectFarcasterResponse",
+      "missing": false,
+      "input": {
+        "userName": "example"
+      },
+      "success": true,
+      "data": {
+        "userName": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectFarcasterResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectFarcasterResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectFarcasterResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectFarcasterResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectFarcasterResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectFarcasterResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectSocialResponse",
+      "missing": false,
+      "input": {
+        "email": null,
+        "address": "example",
+        "chainId": "example",
+        "userName": null
+      },
+      "success": true,
+      "data": {
+        "email": null,
+        "address": "example",
+        "chainId": "example",
+        "userName": null
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectSocialResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectSocialResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectSocialResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectSocialResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectSocialResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameConnectSocialResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetChainIdResponse",
+      "missing": false,
+      "input": {
+        "chainId": "example"
+      },
+      "success": true,
+      "data": {
+        "chainId": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetChainIdResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetChainIdResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetChainIdResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetChainIdResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetChainIdResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetChainIdResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetFarcasterUriResponse",
+      "missing": false,
+      "input": {
+        "url": "example"
+      },
+      "success": true,
+      "data": {
+        "url": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetFarcasterUriResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetFarcasterUriResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetFarcasterUriResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetFarcasterUriResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetFarcasterUriResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetFarcasterUriResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSmartAccountEnabledNetworksResponse",
+      "missing": false,
+      "input": {
+        "smartAccountEnabledNetworks": []
+      },
+      "success": true,
+      "data": {
+        "smartAccountEnabledNetworks": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSmartAccountEnabledNetworksResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSmartAccountEnabledNetworksResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSmartAccountEnabledNetworksResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSmartAccountEnabledNetworksResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSmartAccountEnabledNetworksResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSmartAccountEnabledNetworksResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSocialRedirectUriResponse",
+      "missing": false,
+      "input": {
+        "uri": "example"
+      },
+      "success": true,
+      "data": {
+        "uri": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSocialRedirectUriResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSocialRedirectUriResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSocialRedirectUriResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSocialRedirectUriResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSocialRedirectUriResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetSocialRedirectUriResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetUserResponse",
+      "missing": false,
+      "input": {
+        "email": null,
+        "address": "example",
+        "chainId": "example"
+      },
+      "success": true,
+      "data": {
+        "email": null,
+        "address": "example",
+        "chainId": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetUserResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetUserResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetUserResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetUserResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetUserResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameGetUserResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameInitSmartAccountResponse",
+      "missing": false,
+      "input": {
+        "address": "example",
+        "isDeployed": true
+      },
+      "success": true,
+      "data": {
+        "address": "example",
+        "isDeployed": true
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameInitSmartAccountResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameInitSmartAccountResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameInitSmartAccountResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameInitSmartAccountResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameInitSmartAccountResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameInitSmartAccountResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameIsConnectedResponse",
+      "missing": false,
+      "input": {
+        "isConnected": true
+      },
+      "success": true,
+      "data": {
+        "isConnected": true
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameIsConnectedResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameIsConnectedResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameIsConnectedResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameIsConnectedResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameIsConnectedResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameIsConnectedResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameReadyResponse",
+      "missing": false,
+      "input": {},
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "FrameReadyResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameReadyResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameReadyResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameReadyResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameReadyResponse",
+      "missing": false,
+      "input": {},
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "FrameReadyResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "FrameSession",
+      "missing": false,
+      "input": {
+        "token": "example"
+      },
+      "success": true,
+      "data": {
+        "token": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameSession",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSession",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSession",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSession",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSession",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSession",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSetPreferredAccountResponse",
+      "missing": false,
+      "input": {
+        "type": "example",
+        "address": "example"
+      },
+      "success": true,
+      "data": {
+        "type": "example",
+        "address": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameSetPreferredAccountResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSetPreferredAccountResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSetPreferredAccountResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSetPreferredAccountResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSetPreferredAccountResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSetPreferredAccountResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSwitchNetworkResponse",
+      "missing": false,
+      "input": {
+        "chainId": "example"
+      },
+      "success": true,
+      "data": {
+        "chainId": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameSwitchNetworkResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSwitchNetworkResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSwitchNetworkResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSwitchNetworkResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSwitchNetworkResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameSwitchNetworkResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailResponse",
+      "missing": false,
+      "input": {
+        "action": "VERIFY_PRIMARY_OTP"
+      },
+      "success": true,
+      "data": {
+        "action": "VERIFY_PRIMARY_OTP"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailSecondaryOtpResponse",
+      "missing": false,
+      "input": {
+        "newEmail": "user@example.invalid"
+      },
+      "success": true,
+      "data": {
+        "newEmail": "user@example.invalid"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailSecondaryOtpResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailSecondaryOtpResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailSecondaryOtpResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailSecondaryOtpResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailSecondaryOtpResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "FrameUpdateEmailSecondaryOtpResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "GetTransactionByHashResponse",
+      "missing": false,
+      "input": {
+        "accessList": [],
+        "blockHash": null,
+        "blockNumber": null,
+        "chainId": "example",
+        "from": "example",
+        "gas": "example",
+        "hash": "example",
+        "input": null,
+        "maxFeePerGas": "example",
+        "maxPriorityFeePerGas": "example",
+        "nonce": "example",
+        "r": "example",
+        "s": "example",
+        "to": "example",
+        "transactionIndex": null,
+        "type": "example",
+        "v": "example",
+        "value": "example"
+      },
+      "success": true,
+      "data": {
+        "accessList": [],
+        "blockHash": null,
+        "blockNumber": null,
+        "chainId": "example",
+        "from": "example",
+        "gas": "example",
+        "hash": "example",
+        "input": null,
+        "maxFeePerGas": "example",
+        "maxPriorityFeePerGas": "example",
+        "nonce": "example",
+        "r": "example",
+        "s": "example",
+        "to": "example",
+        "transactionIndex": null,
+        "type": "example",
+        "v": "example",
+        "value": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "GetTransactionByHashResponse",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "GetTransactionByHashResponse",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "GetTransactionByHashResponse",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "GetTransactionByHashResponse",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "GetTransactionByHashResponse",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "GetTransactionByHashResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByHash",
+      "missing": false,
+      "input": {
+        "method": "eth_getBlockTransactionCountByHash",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getBlockTransactionCountByHash",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByHash",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByHash",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByHash",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByHash",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByHash",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByHash",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByNumber",
+      "missing": false,
+      "input": {
+        "method": "eth_getBlockTransactionCountByNumber",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getBlockTransactionCountByNumber",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByNumber",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByNumber",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByNumber",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByNumber",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByNumber",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RcpEthGetBlockTransactionCountByNumber",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthAccountsRequest",
+      "missing": false,
+      "input": {
+        "method": "eth_accounts"
+      },
+      "success": true,
+      "data": {
+        "method": "eth_accounts"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthAccountsRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthAccountsRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthAccountsRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthAccountsRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthAccountsRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthAccountsRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthBlockNumber",
+      "missing": false,
+      "input": {
+        "method": "eth_blockNumber"
+      },
+      "success": true,
+      "data": {
+        "method": "eth_blockNumber"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthBlockNumber",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthBlockNumber",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthBlockNumber",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthBlockNumber",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthBlockNumber",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthBlockNumber",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthCall",
+      "missing": false,
+      "input": {
+        "method": "eth_call",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_call",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthCall",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthCall",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthCall",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthCall",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthCall",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthCall",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthChainId",
+      "missing": false,
+      "input": {
+        "method": "eth_chainId"
+      },
+      "success": true,
+      "data": {
+        "method": "eth_chainId"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthChainId",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthChainId",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthChainId",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthChainId",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthChainId",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthChainId",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthEstimateGas",
+      "missing": false,
+      "input": {
+        "method": "eth_estimateGas",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_estimateGas",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthEstimateGas",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthEstimateGas",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthEstimateGas",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthEstimateGas",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthEstimateGas",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthEstimateGas",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthFeeHistory",
+      "missing": false,
+      "input": {
+        "method": "eth_feeHistory",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_feeHistory",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthFeeHistory",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthFeeHistory",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthFeeHistory",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthFeeHistory",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthFeeHistory",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthFeeHistory",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGasPrice",
+      "missing": false,
+      "input": {
+        "method": "eth_gasPrice"
+      },
+      "success": true,
+      "data": {
+        "method": "eth_gasPrice"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGasPrice",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGasPrice",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGasPrice",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGasPrice",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGasPrice",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGasPrice",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetAccount",
+      "missing": false,
+      "input": {
+        "method": "eth_getAccount",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getAccount",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetAccount",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetAccount",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetAccount",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetAccount",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetAccount",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetAccount",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBalance",
+      "missing": false,
+      "input": {
+        "method": "eth_getBalance",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getBalance",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBalance",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBalance",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBalance",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBalance",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBalance",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBalance",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockByNumber",
+      "missing": false,
+      "input": {
+        "method": "eth_getBlockByNumber",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getBlockByNumber",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockByNumber",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockByNumber",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockByNumber",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockByNumber",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockByNumber",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockByNumber",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockReceipts",
+      "missing": false,
+      "input": {
+        "method": "eth_getBlockReceipts",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getBlockReceipts",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockReceipts",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockReceipts",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockReceipts",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockReceipts",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockReceipts",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockReceipts",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockyByHash",
+      "missing": false,
+      "input": {
+        "method": "eth_getBlockByHash",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getBlockByHash",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockyByHash",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockyByHash",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockyByHash",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockyByHash",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockyByHash",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetBlockyByHash",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetCode",
+      "missing": false,
+      "input": {
+        "method": "eth_getCode",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getCode",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetCode",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetCode",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetCode",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetCode",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetCode",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetCode",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilter",
+      "missing": false,
+      "input": {
+        "method": "eth_getFilterChanges",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getFilterChanges",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilter",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilter",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilter",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilter",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilter",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilter",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilterLogs",
+      "missing": false,
+      "input": {
+        "method": "eth_getFilterLogs",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getFilterLogs",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilterLogs",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilterLogs",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilterLogs",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilterLogs",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilterLogs",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetFilterLogs",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetLogs",
+      "missing": false,
+      "input": {
+        "method": "eth_getLogs",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getLogs",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetLogs",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetLogs",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetLogs",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetLogs",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetLogs",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetLogs",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetProof",
+      "missing": false,
+      "input": {
+        "method": "eth_getProof",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getProof",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetProof",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetProof",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetProof",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetProof",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetProof",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetProof",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetStorageAt",
+      "missing": false,
+      "input": {
+        "method": "eth_getStorageAt",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getStorageAt",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetStorageAt",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetStorageAt",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetStorageAt",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetStorageAt",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetStorageAt",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetStorageAt",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockHashAndIndex",
+      "missing": false,
+      "input": {
+        "method": "eth_getTransactionByBlockHashAndIndex",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getTransactionByBlockHashAndIndex",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockHashAndIndex",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockHashAndIndex",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockHashAndIndex",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockHashAndIndex",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockHashAndIndex",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockHashAndIndex",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockNumberAndIndex",
+      "missing": false,
+      "input": {
+        "method": "eth_getTransactionByBlockNumberAndIndex",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getTransactionByBlockNumberAndIndex",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockNumberAndIndex",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockNumberAndIndex",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockNumberAndIndex",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockNumberAndIndex",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockNumberAndIndex",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByBlockNumberAndIndex",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByHash",
+      "missing": false,
+      "input": {
+        "method": "eth_getTransactionByHash",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getTransactionByHash",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByHash",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByHash",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByHash",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByHash",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByHash",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionByHash",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionCount",
+      "missing": false,
+      "input": {
+        "method": "eth_getTransactionCount",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getTransactionCount",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionCount",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionCount",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionCount",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionCount",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionCount",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionCount",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionReceipt",
+      "missing": false,
+      "input": {
+        "method": "eth_getTransactionReceipt",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getTransactionReceipt",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionReceipt",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionReceipt",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionReceipt",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionReceipt",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionReceipt",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetTransactionReceipt",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockHash",
+      "missing": false,
+      "input": {
+        "method": "eth_getUncleCountByBlockHash",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getUncleCountByBlockHash",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockHash",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockHash",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockHash",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockHash",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockHash",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockHash",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockNumber",
+      "missing": false,
+      "input": {
+        "method": "eth_getUncleCountByBlockNumber",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_getUncleCountByBlockNumber",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockNumber",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockNumber",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockNumber",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockNumber",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockNumber",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthGetUncleCountByBlockNumber",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthMaxPriorityFeePerGas",
+      "missing": false,
+      "input": {
+        "method": "eth_maxPriorityFeePerGas"
+      },
+      "success": true,
+      "data": {
+        "method": "eth_maxPriorityFeePerGas"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthMaxPriorityFeePerGas",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthMaxPriorityFeePerGas",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthMaxPriorityFeePerGas",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthMaxPriorityFeePerGas",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthMaxPriorityFeePerGas",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthMaxPriorityFeePerGas",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewBlockFilter",
+      "missing": false,
+      "input": {
+        "method": "eth_newBlockFilter"
+      },
+      "success": true,
+      "data": {
+        "method": "eth_newBlockFilter"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewBlockFilter",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewBlockFilter",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewBlockFilter",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewBlockFilter",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewBlockFilter",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewBlockFilter",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewFilter",
+      "missing": false,
+      "input": {
+        "method": "eth_newFilter",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_newFilter",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewFilter",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewFilter",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewFilter",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewFilter",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewFilter",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewFilter",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewPendingTransactionFilter",
+      "missing": false,
+      "input": {
+        "method": "eth_newPendingTransactionFilter"
+      },
+      "success": true,
+      "data": {
+        "method": "eth_newPendingTransactionFilter"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewPendingTransactionFilter",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewPendingTransactionFilter",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewPendingTransactionFilter",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewPendingTransactionFilter",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewPendingTransactionFilter",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthNewPendingTransactionFilter",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendRawTransaction",
+      "missing": false,
+      "input": {
+        "method": "eth_sendRawTransaction",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_sendRawTransaction",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendRawTransaction",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendRawTransaction",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendRawTransaction",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendRawTransaction",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendRawTransaction",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendRawTransaction",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendTransactionRequest",
+      "missing": false,
+      "input": {
+        "method": "eth_sendTransaction",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_sendTransaction",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendTransactionRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendTransactionRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendTransactionRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendTransactionRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendTransactionRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSendTransactionRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSignTypedDataV4",
+      "missing": false,
+      "input": {
+        "method": "eth_signTypedData_v4",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_signTypedData_v4",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSignTypedDataV4",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSignTypedDataV4",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSignTypedDataV4",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSignTypedDataV4",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSignTypedDataV4",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSignTypedDataV4",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSyncing",
+      "missing": false,
+      "input": {
+        "method": "eth_syncing",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_syncing",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSyncing",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSyncing",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSyncing",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSyncing",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSyncing",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcEthSyncing",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcPersonalSignRequest",
+      "missing": false,
+      "input": {
+        "method": "personal_sign",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "personal_sign",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcPersonalSignRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcPersonalSignRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcPersonalSignRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcPersonalSignRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcPersonalSignRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcPersonalSignRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcResponse",
+      "missing": true,
+      "success": true,
+      "dataMissing": true
+    },
+    {
+      "group": "frame",
+      "name": "RpcResponse",
+      "missing": true,
+      "success": true,
+      "dataMissing": true
+    },
+    {
+      "group": "frame",
+      "name": "RpcResponse",
+      "missing": false,
+      "input": null,
+      "success": true,
+      "data": null
+    },
+    {
+      "group": "frame",
+      "name": "RpcResponse",
+      "missing": false,
+      "input": false,
+      "success": true,
+      "data": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcResponse",
+      "missing": false,
+      "input": [],
+      "success": true,
+      "data": []
+    },
+    {
+      "group": "frame",
+      "name": "RpcResponse",
+      "missing": false,
+      "input": {},
+      "success": true,
+      "data": {}
+    },
+    {
+      "group": "frame",
+      "name": "RpcResponse",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": true,
+      "data": {
+        "type": "invalid",
+        "method": "invalid"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAllTransactionsRequest",
+      "missing": false,
+      "input": {
+        "method": "solana_signAllTransactions",
+        "params": {
+          "transactions": []
+        }
+      },
+      "success": true,
+      "data": {
+        "method": "solana_signAllTransactions",
+        "params": {
+          "transactions": []
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAllTransactionsRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAllTransactionsRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAllTransactionsRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAllTransactionsRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAllTransactionsRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAllTransactionsRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAndSendTransactionRequest",
+      "missing": false,
+      "input": {
+        "method": "solana_signAndSendTransaction",
+        "params": {
+          "transaction": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "method": "solana_signAndSendTransaction",
+        "params": {
+          "transaction": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAndSendTransactionRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAndSendTransactionRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAndSendTransactionRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAndSendTransactionRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAndSendTransactionRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignAndSendTransactionRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignMessageRequest",
+      "missing": false,
+      "input": {
+        "method": "solana_signMessage",
+        "params": {
+          "message": "example",
+          "pubkey": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "method": "solana_signMessage",
+        "params": {
+          "message": "example",
+          "pubkey": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignMessageRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignMessageRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignMessageRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignMessageRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignMessageRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignMessageRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignTransactionRequest",
+      "missing": false,
+      "input": {
+        "method": "solana_signTransaction",
+        "params": {
+          "transaction": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "method": "solana_signTransaction",
+        "params": {
+          "transaction": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignTransactionRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignTransactionRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignTransactionRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignTransactionRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignTransactionRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcSolanaSignTransactionRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcUnistallFilter",
+      "missing": false,
+      "input": {
+        "method": "eth_uninstallFilter",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "eth_uninstallFilter",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "RpcUnistallFilter",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcUnistallFilter",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcUnistallFilter",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcUnistallFilter",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcUnistallFilter",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "RpcUnistallFilter",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "SIWXMessage",
+      "missing": false,
+      "input": {
+        "accountAddress": "example",
+        "chainId": "example",
+        "domain": "example",
+        "uri": "example",
+        "version": "example",
+        "nonce": "example"
+      },
+      "success": true,
+      "data": {
+        "accountAddress": "example",
+        "chainId": "example",
+        "domain": "example",
+        "uri": "example",
+        "version": "example",
+        "nonce": "example"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "SIWXMessage",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "SIWXMessage",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "SIWXMessage",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "SIWXMessage",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "SIWXMessage",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "SIWXMessage",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/SWITCH_NETWORK",
+        "payload": {
+          "chainId": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/SWITCH_NETWORK",
+        "payload": {
+          "chainId": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/CONNECT_EMAIL",
+        "payload": {
+          "email": "user@example.invalid"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/CONNECT_EMAIL",
+        "payload": {
+          "email": "user@example.invalid"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/CONNECT_DEVICE"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/CONNECT_DEVICE"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/CONNECT_OTP",
+        "payload": {
+          "otp": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/CONNECT_OTP",
+        "payload": {
+          "otp": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/CONNECT_SOCIAL",
+        "payload": {
+          "uri": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/CONNECT_SOCIAL",
+        "payload": {
+          "uri": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/GET_FARCASTER_URI"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/GET_FARCASTER_URI"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/CONNECT_FARCASTER"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/CONNECT_FARCASTER"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/GET_USER"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/GET_USER"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/GET_SOCIAL_REDIRECT_URI",
+        "payload": {
+          "provider": "google"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/GET_SOCIAL_REDIRECT_URI",
+        "payload": {
+          "provider": "google"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/SIGN_OUT"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/SIGN_OUT"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/IS_CONNECTED"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/IS_CONNECTED"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/GET_CHAIN_ID"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/GET_CHAIN_ID"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/GET_SMART_ACCOUNT_ENABLED_NETWORKS"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/GET_SMART_ACCOUNT_ENABLED_NETWORKS"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/INIT_SMART_ACCOUNT"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/INIT_SMART_ACCOUNT"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/SET_PREFERRED_ACCOUNT",
+        "payload": {
+          "type": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/SET_PREFERRED_ACCOUNT",
+        "payload": {
+          "type": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/RPC_REQUEST",
+        "payload": {
+          "method": "personal_sign",
+          "params": []
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/RPC_REQUEST",
+        "payload": {
+          "method": "personal_sign",
+          "params": []
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/UPDATE_EMAIL",
+        "payload": {
+          "email": "user@example.invalid"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/UPDATE_EMAIL",
+        "payload": {
+          "email": "user@example.invalid"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/UPDATE_EMAIL_PRIMARY_OTP",
+        "payload": {
+          "otp": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/UPDATE_EMAIL_PRIMARY_OTP",
+        "payload": {
+          "otp": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/UPDATE_EMAIL_SECONDARY_OTP",
+        "payload": {
+          "otp": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/UPDATE_EMAIL_SECONDARY_OTP",
+        "payload": {
+          "otp": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/SYNC_THEME",
+        "payload": {}
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/SYNC_THEME",
+        "payload": {}
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/SYNC_DAPP_DATA",
+        "payload": {
+          "projectId": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/SYNC_DAPP_DATA",
+        "payload": {
+          "projectId": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/RELOAD"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/RELOAD"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-app/RPC_ABORT"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-app/RPC_ABORT"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.appEvent",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/SWITCH_NETWORK_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/SWITCH_NETWORK_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/SWITCH_NETWORK_SUCCESS",
+        "payload": {
+          "chainId": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/SWITCH_NETWORK_SUCCESS",
+        "payload": {
+          "chainId": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/CONNECT_EMAIL_SUCCESS",
+        "payload": {
+          "action": "VERIFY_DEVICE"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/CONNECT_EMAIL_SUCCESS",
+        "payload": {
+          "action": "VERIFY_DEVICE"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/CONNECT_EMAIL_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/CONNECT_EMAIL_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/GET_FARCASTER_URI_SUCCESS",
+        "payload": {
+          "url": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/GET_FARCASTER_URI_SUCCESS",
+        "payload": {
+          "url": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/GET_FARCASTER_URI_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/GET_FARCASTER_URI_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/CONNECT_FARCASTER_SUCCESS",
+        "payload": {
+          "userName": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/CONNECT_FARCASTER_SUCCESS",
+        "payload": {
+          "userName": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/CONNECT_FARCASTER_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/CONNECT_FARCASTER_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/CONNECT_OTP_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/CONNECT_OTP_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/CONNECT_OTP_SUCCESS"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/CONNECT_OTP_SUCCESS"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/CONNECT_DEVICE_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/CONNECT_DEVICE_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/CONNECT_DEVICE_SUCCESS"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/CONNECT_DEVICE_SUCCESS"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/CONNECT_SOCIAL_SUCCESS",
+        "payload": {
+          "email": null,
+          "address": "example",
+          "chainId": "example",
+          "userName": null
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/CONNECT_SOCIAL_SUCCESS",
+        "payload": {
+          "email": null,
+          "address": "example",
+          "chainId": "example",
+          "userName": null
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/CONNECT_SOCIAL_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/CONNECT_SOCIAL_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/GET_USER_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/GET_USER_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/GET_USER_SUCCESS",
+        "payload": {
+          "email": null,
+          "address": "example",
+          "chainId": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/GET_USER_SUCCESS",
+        "payload": {
+          "email": null,
+          "address": "example",
+          "chainId": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/GET_SOCIAL_REDIRECT_URI_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/GET_SOCIAL_REDIRECT_URI_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/GET_SOCIAL_REDIRECT_URI_SUCCESS",
+        "payload": {
+          "uri": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/GET_SOCIAL_REDIRECT_URI_SUCCESS",
+        "payload": {
+          "uri": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/SIGN_OUT_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/SIGN_OUT_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/SIGN_OUT_SUCCESS"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/SIGN_OUT_SUCCESS"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/IS_CONNECTED_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/IS_CONNECTED_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/IS_CONNECTED_SUCCESS",
+        "payload": {
+          "isConnected": true
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/IS_CONNECTED_SUCCESS",
+        "payload": {
+          "isConnected": true
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/GET_CHAIN_ID_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/GET_CHAIN_ID_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/GET_CHAIN_ID_SUCCESS",
+        "payload": {
+          "chainId": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/GET_CHAIN_ID_SUCCESS",
+        "payload": {
+          "chainId": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/RPC_REQUEST_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/RPC_REQUEST_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/RPC_REQUEST_SUCCESS"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/RPC_REQUEST_SUCCESS"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/SESSION_UPDATE",
+        "payload": {
+          "token": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/SESSION_UPDATE",
+        "payload": {
+          "token": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/UPDATE_EMAIL_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/UPDATE_EMAIL_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/UPDATE_EMAIL_SUCCESS",
+        "payload": {
+          "action": "VERIFY_PRIMARY_OTP"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/UPDATE_EMAIL_SUCCESS",
+        "payload": {
+          "action": "VERIFY_PRIMARY_OTP"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/UPDATE_EMAIL_PRIMARY_OTP_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/UPDATE_EMAIL_PRIMARY_OTP_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/UPDATE_EMAIL_PRIMARY_OTP_SUCCESS"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/UPDATE_EMAIL_PRIMARY_OTP_SUCCESS"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/UPDATE_EMAIL_SECONDARY_OTP_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/UPDATE_EMAIL_SECONDARY_OTP_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/UPDATE_EMAIL_SECONDARY_OTP_SUCCESS",
+        "payload": {
+          "newEmail": "user@example.invalid"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/UPDATE_EMAIL_SECONDARY_OTP_SUCCESS",
+        "payload": {
+          "newEmail": "user@example.invalid"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/SYNC_THEME_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/SYNC_THEME_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/SYNC_THEME_SUCCESS"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/SYNC_THEME_SUCCESS"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/SYNC_DAPP_DATA_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/SYNC_DAPP_DATA_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/SYNC_DAPP_DATA_SUCCESS"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/SYNC_DAPP_DATA_SUCCESS"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/GET_SMART_ACCOUNT_ENABLED_NETWORKS_SUCCESS",
+        "payload": {
+          "smartAccountEnabledNetworks": []
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/GET_SMART_ACCOUNT_ENABLED_NETWORKS_SUCCESS",
+        "payload": {
+          "smartAccountEnabledNetworks": []
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/GET_SMART_ACCOUNT_ENABLED_NETWORKS_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/GET_SMART_ACCOUNT_ENABLED_NETWORKS_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/INIT_SMART_ACCOUNT_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/INIT_SMART_ACCOUNT_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/SET_PREFERRED_ACCOUNT_SUCCESS",
+        "payload": {
+          "type": "example",
+          "address": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/SET_PREFERRED_ACCOUNT_SUCCESS",
+        "payload": {
+          "type": "example",
+          "address": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/SET_PREFERRED_ACCOUNT_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/SET_PREFERRED_ACCOUNT_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/READY",
+        "payload": {}
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/READY",
+        "payload": {}
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/RELOAD_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/RELOAD_ERROR",
+        "payload": {
+          "message": "example"
+        }
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "@w3m-frame/RELOAD_SUCCESS"
+      },
+      "success": true,
+      "data": {
+        "type": "@w3m-frame/RELOAD_SUCCESS"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "W3mFrameSchema.frameEvent",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetAssetsRequest",
+      "missing": false,
+      "input": {
+        "method": "wallet_getAssets"
+      },
+      "success": true,
+      "data": {
+        "method": "wallet_getAssets"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetAssetsRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetAssetsRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetAssetsRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetAssetsRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetAssetsRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetAssetsRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCallsReceiptRequest",
+      "missing": false,
+      "input": {
+        "method": "wallet_getCallsStatus",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "wallet_getCallsStatus",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCallsReceiptRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCallsReceiptRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCallsReceiptRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCallsReceiptRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCallsReceiptRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCallsReceiptRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCapabilitiesRequest",
+      "missing": false,
+      "input": {
+        "method": "wallet_getCapabilities"
+      },
+      "success": true,
+      "data": {
+        "method": "wallet_getCapabilities"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCapabilitiesRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCapabilitiesRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCapabilitiesRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCapabilitiesRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCapabilitiesRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGetCapabilitiesRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGrantPermissionsRequest",
+      "missing": false,
+      "input": {
+        "method": "wallet_grantPermissions",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "wallet_grantPermissions",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "WalletGrantPermissionsRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGrantPermissionsRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGrantPermissionsRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGrantPermissionsRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGrantPermissionsRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletGrantPermissionsRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletRevokePermissionsRequest",
+      "missing": false,
+      "input": {
+        "method": "wallet_revokePermissions"
+      },
+      "success": true,
+      "data": {
+        "method": "wallet_revokePermissions"
+      }
+    },
+    {
+      "group": "frame",
+      "name": "WalletRevokePermissionsRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletRevokePermissionsRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletRevokePermissionsRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletRevokePermissionsRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletRevokePermissionsRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletRevokePermissionsRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletSendCallsRequest",
+      "missing": false,
+      "input": {
+        "method": "wallet_sendCalls",
+        "params": []
+      },
+      "success": true,
+      "data": {
+        "method": "wallet_sendCalls",
+        "params": []
+      }
+    },
+    {
+      "group": "frame",
+      "name": "WalletSendCallsRequest",
+      "missing": true,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletSendCallsRequest",
+      "missing": false,
+      "input": null,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletSendCallsRequest",
+      "missing": false,
+      "input": false,
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletSendCallsRequest",
+      "missing": false,
+      "input": [],
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletSendCallsRequest",
+      "missing": false,
+      "input": {},
+      "success": false
+    },
+    {
+      "group": "frame",
+      "name": "WalletSendCallsRequest",
+      "missing": false,
+      "input": {
+        "type": "invalid",
+        "method": "invalid"
+      },
+      "success": false
+    }
+  ]
+}

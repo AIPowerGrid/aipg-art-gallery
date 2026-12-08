@@ -34,6 +34,8 @@ jobs to the grid and serves gallery/media.
   for low-headroom hosts. Main-only provenance and local verification precede
   extraction; packaging is not activation or paid browser proof. Read its DOX.
 - **`tests/e2e/`** — production-build browser coverage. Owned in `tests/AGENTS.md`.
+- **`patches/`** — version-bound third-party runtime/declaration security ports.
+  Owned in `patches/AGENTS.md`; installation must fail if a patch cannot apply.
 - **`supabase/schema.sql`**, **`config/styles.json`**, **`data/gallery.json`** — DB schema,
   prompt-style presets, seed/file-store gallery data.
 - **`docs/`** — `SECURITY_AUDIT_REPORT.md`, `GALLERY_OPTIMIZATION.md` (reference, read before
@@ -69,13 +71,22 @@ jobs to the grid and serves gallery/media.
   remain mandatory; a symbol finding is not proof that every advisory's
   runtime prerequisites are exposed. Historical deployment proof is not a
   current vulnerability clearance or permission to use an older rollback.
-- Keep Next.js and its ESLint config pinned together at 16.3.8 or a reviewed
+- Keep Next.js and its ESLint config pinned together at 16.5.1 or a reviewed
   newer patch, with sharp at least 0.35.5, Axios at least 1.20.0 and source-map-js
   at least 1.2.2. The October image-optimizer/dependency advisories supersede
   the earlier scan clearance. The Next.js AVIF optimizer
   advisory GHSA-2xp9-vwfh-vxw4 and sharp advisory GHSA-rgj7-g3m4-5g8c gate
   deployment; do not bypass the production dependency audit or roll back to
   affected image-processing packages to undo an unrelated UI change.
+  Keep follow-redirects at least1.16.3 for the cross-origin credential-header
+  fixes (GHSA-q3jh-wrc6-jgq8 and GHSA-8r9p-f939-6h3c); never bypass the audit.
+- The December security graph also pins ws8.23.1 and native Zod4.6.7.
+  Coinbase CDP uses its official1.64.0 port. Reown AppKit Wallet1.8.19 has a
+  version-bound runtime patch preserving three optional fields and regenerated
+  native Zod4 declarations from hash-pinned upstream TypeScript. Never use
+  `zod/v3`, suppress the audit or copy the main website's old declarations.
+  Run the633-case runtime baseline, typed contract and read-only wallet browser
+  checks on changes. See `deploy/SECURITY_2026_12.md` for scope and reproduction.
 - Tailwind and its animation plugin are build-only dev dependencies. Keep
   production builds before lockfile-based pruning and verify `next start`
   afterward; do not reintroduce the vulnerable build-tool peer chain into the
@@ -245,3 +256,4 @@ These are non-negotiable across the repo. Children may add stricter rules, never
 - [scripts/AGENTS.md](scripts/AGENTS.md) — ops, data-import, and Supabase-setup scripts.
 - [tests/AGENTS.md](tests/AGENTS.md) — production-build Playwright route tests.
 - [deploy/AGENTS.md](deploy/AGENTS.md) — production LXC deployment contract.
+- [patches/AGENTS.md](patches/AGENTS.md) — pinned wallet validator security port.

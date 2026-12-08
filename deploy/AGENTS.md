@@ -28,6 +28,12 @@ Next.js web process and Go API process from one commit-pinned release.
 
 ## Local Contracts
 
+- December's security candidate uses the paired Next/ESLint16.5.1, ws8.23.1,
+  follow-redirects1.16.3 and native Zod4.6.7 graph, an official Coinbase port
+  and version-bound Reown runtime/declaration patch. Run wallet schema checks
+  after production pruning too. `SECURITY_2026_12.md` records qualification,
+  limitations and reproduction, not activation. A normal rollback for the
+  layout change must retain these security fixes.
 - October20's MOSS rollout selects `gallery-c972bfa4` with Core0d2ee0b7.
   Exact-main provenance, host pruned-runtime and restored-backup race gates
   pass, followed by one purchased img2img/browser/reload canary at10000micro-USD.
